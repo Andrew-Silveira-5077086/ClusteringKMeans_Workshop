@@ -1,0 +1,1 @@
+This shows the KMeans data of our dataset. It shows the clusters of prices of each province since 2017 of food products.
